@@ -316,7 +316,7 @@ Surveys = {
         "start_row": 1,
     },
     "NUMBAT": {
-        "url": "https://plimaye0329.github.io/NUMBAT/plain.html",
+        "url": "https://cryopaf-gbps.github.io/numbat/plain.html",
         "type": "HTML",
         "pulsar_column": 0,
         "ra_column": 1,
